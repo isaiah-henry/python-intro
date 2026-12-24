@@ -11,3 +11,19 @@ elif user_input >= 18:
     print("You are old enough to drive")
 else:
     print(f"Please wait {years_before_eligable} years")
+
+# Compare the values of my_age and your_age using if … 
+# else. Who is older (me or you)? Use input(“Enter your age: ”)
+# to get the age as input. You can use a nested condition to print 
+# 'year' for 1 year difference in age, 'years' for bigger differences,
+#  and a custom text if my_age = your_age. Output:
+
+my_age = 24
+user_age = int(input("Whats your age: "))
+
+if my_age > user_age:
+    print(f"You are {my_age - user_age} years younger than me")
+elif my_age < user_age:
+    print(f"You are {user_age - my_age} years older than me")
+else:
+    print("We are the same age")
