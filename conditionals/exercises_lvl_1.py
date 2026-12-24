@@ -27,3 +27,20 @@ elif my_age < user_age:
     print(f"You are {user_age - my_age} years older than me")
 else:
     print("We are the same age")
+
+# Get two numbers from the user using input prompt.
+# If a is greater than b return a is greater than b, 
+# if a is less b return a is smaller than b, else a is equal to b. Output:
+
+user_a = int(input("Provide an integer: "))
+user_b = int(input("Provide a 2nd integer: "))
+
+if user_a > user_b:
+    print(f"{user_a} is greater than {user_b}")
+elif user_a < user_b:
+    print(f"{user_a} is less than {user_b}")
+else:
+    print(f"{user_a} is the same as {user_b}")
+
+
+
