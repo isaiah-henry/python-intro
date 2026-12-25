@@ -13,13 +13,13 @@
 # 13.Split "Coding For All" using spaces as the separator.
 # 14.Split the following string at the commas:
 # 15.Retrieve the character at index 0 in "Coding For All".
-#16	Determine the last index of "Coding For All".
-#17	Retrieve the character at index 10 in "Coding For All".
-#18	Generate an acronym for "Python For Everyone".
-#19	Generate an acronym for "Coding For All".
-#20	Use .index() to find the first occurrence of C in "Coding For All".
-#21	Use .index() to find the first occurrence of F in "Coding For All".
-#22	Use .rfind() to find the last occurrence of lowercase l in "Coding For All People".
+# 16 Determine the last index of "Coding For All".
+# 17 Retrieve the character at index 10 in "Coding For All".
+# 18 Generate an acronym for "Python For Everyone".
+# 19 Generate an acronym for "Coding For All".
+# 20 Use .index() to find the first occurrence of C in "Coding For All".
+# 21 Use .index() to find the first occurrence of F in "Coding For All".
+# 22 Use .rfind() to find the last occurrence of lowercase l in "Coding For All People".
 
 
 # exercises 1-5
@@ -57,5 +57,31 @@ print(company.index("C"))
 print(company.index("F"))
 print(company_people.rfind("l"))
 
+# exercises 23-27
+#23	Find the first occurrence of because using .index() or .find().
+#24	Find the last occurrence of because using .rindex().
+#25	Extract because because because using slicing.
 
+sentence = "You cannot end a sentence with because because because is a conjunction"
+print(sentence.index("because"))
+print(sentence.rindex("because"))
 
+first_last_because = sentence[31 : 54]
+print(first_last_because)
+
+#Check whether "Coding For All" starts with "Coding".
+#29	Check whether "Coding For All" ends with "coding".
+#30	Remove the surrounding whitespace from "   Coding For All     ".
+#31	Determine which of "30DaysOfPython" and "thirty_days_of_python" returns True when using .isidentifier().
+#32	Join ['Django', 'Flask', 'Bottle', 'Pyramid', 'Falcon'] using "# " as the separator.
+
+print(company.startswith("Coding"))
+print(company.endswith("coding"))
+
+coding_for_all_no_spaces = ("   Coding For All     ").strip()
+print(coding_for_all_no_spaces)
+print("30DaysOfPython".isidentifier())
+print("thirty_days_of_python".isidentifier())
+
+python_list = ["Django", "Flask", "Bottle", "Pyramid", "Falcon"]
+python_list = python_list.join("#")
