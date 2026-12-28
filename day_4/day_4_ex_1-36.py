@@ -84,4 +84,5 @@ print("30DaysOfPython".isidentifier())
 print("thirty_days_of_python".isidentifier())
 
 python_list = ["Django", "Flask", "Bottle", "Pyramid", "Falcon"]
-python_list = python_list.join("#")
+python_list = python_list.join(python_list, "#")
+print(python_list)
